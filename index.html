@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yummy</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- ===== WHITE LEFT STATIC NAVBAR ===== -->
+<div class="side-nav" id="sideNav">
+    <img src="images/logo.png" class="nav-logo" alt="Logo">
+    <i id="openNav" class="fa-solid fa-bars"></i>
+    <div class="nav-bottom">
+        <i class="fa-solid fa-globe"></i>
+        <i class="fa-solid fa-share-nodes"></i>
+    </div>
+</div>
+
+<!-- ===== DARK SLIDING MENU ===== -->
+<div id="overlay"></div>
+<div id="mainMenu" class="main-menu">
+    <i id="closeNav" class="fa-solid fa-xmark close-btn"></i>
+    <ul class="menu-links">
+        <li class="menu-item" data-target="search">Search</li>
+        <li class="menu-item" data-target="categories">Categories</li>
+        <li class="menu-item" data-target="area">Area</li>
+        <li class="menu-item" data-target="ingredients">Ingredients</li>
+        <li class="menu-item" data-target="contact">Contact Us</li>
+    </ul>
+    <div class="menu-social">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+    </div>
+    <p class="copyright">Copyright © 2019 All Rights Reserved.</p>
+</div>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div id="content"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
